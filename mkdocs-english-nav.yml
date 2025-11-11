@@ -1,0 +1,84 @@
+nav:
+  - Home: index.md
+  - About: about.md
+  
+  - 🔤 Basics:
+    - Basics Overview: basics/index.md
+    - Alphabet & Sounds: basics/alphabet.md
+    - Pronunciation Guide: basics/pronunciation.md
+    - Phonetics: basics/phonetics.md
+    - Greetings & Introductions: basics/greetings.md
+    - Numbers: basics/numbers.md
+
+  - 📚 Grammar:
+    - Grammar Overview: grammar/index.md
+    - Parts of Speech: grammar/parts-of-speech.md
+    - Nouns: grammar/nouns/index.md
+    - Verbs: grammar/verbs/index.md
+    - Tenses: grammar/verbs/present-tenses.md
+    - Adjectives: grammar/adjectives/index.md
+    - Sentence Structure: grammar/sentence-structure/index.md
+    - Common Mistakes: grammar/common-mistakes.md
+
+  - 💬 Vocabulary:
+    - Vocabulary Overview: vocabulary/index.md
+    - Everyday Words: vocabulary/everyday/index.md
+    - Home & City: vocabulary/home-city/index.md
+    - Food & Drinks: vocabulary/food-drinks/index.md
+    - Work & Education: vocabulary/work-education/index.md
+    - Travel: vocabulary/travel/index.md
+
+  - 🗣️ Communication:
+    - Communication Overview: communication/index.md
+    - Everyday Conversations: communication/everyday-conversations/index.md
+    - Business English: communication/business-communication/index.md
+    - Telephone Skills: communication/telephone/index.md
+    - Writing Skills: communication/writing/index.md
+
+  - 📊 CEFR Levels:
+    - Levels Overview: levels/index.md
+    - A1 Beginner: levels/a1-beginner/index.md
+    - A2 Elementary: levels/a2-elementary/index.md
+    - B1 Intermediate: levels/b1-intermediate/index.md
+    - B2 Upper-Intermediate: levels/b2-upper-intermediate/index.md
+    - C1 Advanced: levels/c1-advanced/index.md
+    - C2 Proficient: levels/c2-proficient/index.md
+
+  - 🌍 Culture:
+    - Culture Overview: culture/index.md
+    - English-Speaking Countries: culture/english-speaking-countries/index.md
+    - Customs & Traditions: culture/customs-traditions/index.md
+    - Media & Entertainment: culture/media-entertainment/index.md
+    - Regional Variations: culture/regional-variations/index.md
+
+  - 💪 Practice:
+    - Exercises Overview: exercises/index.md
+    - Grammar Exercises: exercises/grammar/index.md
+    - Vocabulary Practice: exercises/vocabulary/index.md
+    - Listening Practice: exercises/listening/index.md
+    - Reading Practice: exercises/reading/index.md
+    - Writing Practice: exercises/writing/index.md
+    - Speaking Practice: exercises/speaking/index.md
+
+  - 🎯 Exams:
+    - Exams Overview: exams/index.md
+    - International Exams: exams/international-exams/index.md
+    - IELTS: exams/international-exams/ielts.md
+    - TOEFL: exams/international-exams/toefl.md
+    - Cambridge Exams: exams/international-exams/cambridge/index.md
+    - Exam Preparation: exams/preparation/index.md
+
+  - 🧠 Learning Strategies:
+    - Strategies Overview: learning-strategies/index.md
+    - Study Techniques: learning-strategies/study-techniques/index.md
+    - Motivation & Goals: learning-strategies/motivation/index.md
+    - Common Mistakes: learning-strategies/common-mistakes/index.md
+    - Language Immersion: learning-strategies/immersion/index.md
+
+  - 📚 Resources:
+    - Resources Overview: resources/index.md
+    - Apps & Tools: resources/apps-tools/index.md
+    - Books & Materials: resources/books-materials/index.md
+    - Online Courses: resources/online-courses/index.md
+    - Media Resources: resources/media/index.md
+    - Communities: resources/communities/index.md
